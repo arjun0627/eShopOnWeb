@@ -3,7 +3,11 @@ name: eShopOnWeb CI Pipeline
 on:
   push:
     branches:
-      - main
+      - '**'
+
+  pull_request:
+    branches:
+      - '**'
 
   workflow_dispatch:
 
