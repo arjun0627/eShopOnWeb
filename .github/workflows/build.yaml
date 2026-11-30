@@ -3,7 +3,7 @@ name: eShopOnWeb CI Pipeline
 on:
   pull_request:
     branches:
-      - feature/demo
+      -  main
 
   workflow_dispatch:
 
