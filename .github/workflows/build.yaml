@@ -1,13 +1,9 @@
 name: eShopOnWeb CI Pipeline
 
 on:
-  push:
-    branches:
-      - '**'
-
   pull_request:
     branches:
-      - '**'
+      - feature/demo
 
   workflow_dispatch:
 
@@ -27,7 +23,7 @@ jobs:
       - name: Setup Java 17
         uses: actions/setup-java@v4
         with:
-          distribution: 'temurin'
+          distribution: temurin
           java-version: '17'
 
       - name: Restore Dependencies
@@ -77,9 +73,7 @@ jobs:
 
       - name: Upload Artifact To S3
         run: |
-          aws s3 cp \
-          src/Web/bin/Release/net8.0/app-v2.zip \
-          s3://eshop-demo-artifacts-nagarjun/
+          aws s3 cp src/Web/bin/Release/net8.0/app-v2.zip s3://eshop-demo-artifacts-nagarjun/
 
       - name: Pipeline Success
         if: success()
