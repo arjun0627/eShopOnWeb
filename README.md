@@ -166,8 +166,12 @@ You can also run the applications by using the instructions located in their `Do
 
 ## Community Extensions
 
+Testing Jenkins Multibranch Pipeline from feature/demo branch
 We have some great contributions from the community, and while these aren't maintained by Microsoft we still want to highlight them.
 
 [eShopOnWeb VB.NET](https://github.com/VBAndCs/eShopOnWeb_VB.NET) by Mohammad Hamdy Ghanem
 
 [FShopOnWeb](https://github.com/NitroDevs/FShopOnWeb) An F# take on eShopOnWeb by Sean G. Wright and Kyle McMaster
+monthluy meeting
+
+Trigger Build - 12 Nov 2026 - 13:55
